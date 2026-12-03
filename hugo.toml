@@ -27,3 +27,11 @@ theme = 'beautifulhugo'
   name ='Terms'
   url = ''
   weight = 20
+[[menus.main]]
+  name ='Q&A'
+  url = '/Q&A'
+  weight = 20
+  [[menus.main]]
+  name ='Contact'
+  url = '/Contact'
+  weight = 20
