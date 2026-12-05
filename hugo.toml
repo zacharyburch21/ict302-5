@@ -6,11 +6,11 @@ theme = 'beautifulhugo'
 [[menus.main]]
   name ='Home'
   url = '/'
-  weight = 20
+  weight = 10
 [[menus.main]]
   name ='Employee Parking'
   url = '/Employee_Parking'
-  weight = 20
+  weight = 30
  [[menus.main]]
   name ='Student Parking'
   url = '/Student_Parking'
@@ -18,7 +18,7 @@ theme = 'beautifulhugo'
  [[menus.main]]
   name ='Visitor Parking'
   url = '/Visitor_Parking'
-  weight = 20
+  weight = 40
  [[menus.footer]]
   name ='Privacy'
   url = '/Visitor_Parking'
@@ -30,8 +30,8 @@ theme = 'beautifulhugo'
 [[menus.main]]
   name ='Q&A'
   url = '/Q&A'
-  weight = 20
+  weight = 50
   [[menus.main]]
   name ='Contact'
   url = '/Contact'
-  weight = 20
+  weight = 60
