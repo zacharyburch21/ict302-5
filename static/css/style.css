@@ -20,26 +20,37 @@
     margin-bottom: 25px;
 }
 
-/* Form Groups */
-.form-group {
+/* Force Form Fields Into Vertical Layout */
+.contact-form form {
     display: flex;
     flex-direction: column;
+    width: 100%;
+}
+
+.contact-form .form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
     width: 100%;
     margin-bottom: 20px;
 }
 
-/* Labels */
-.form-group label {
+/* Labels Above Input Boxes */
+.contact-form .form-group label {
     display: block;
+    width: 100%;
     margin-bottom: 8px;
     font-weight: 600;
     color: #333;
+    text-align: left;
 }
 
 /* Name, Email, Subject Inputs */
-.form-group input {
+.contact-form .form-group input {
+    display: block;
     width: 100%;
     height: 45px;
+    min-height: 45px;
     box-sizing: border-box;
     padding: 10px 12px;
     border: 1px solid #ccc;
@@ -49,10 +60,12 @@
     font-family: inherit;
 }
 
-/* Message Textarea */
-.form-group textarea {
+/* Message Textarea - 3 Rows */
+.contact-form .form-group textarea {
+    display: block;
     width: 100%;
     height: 75px;
+    min-height: 75px;
     box-sizing: border-box;
     padding: 10px 12px;
     border: 1px solid #ccc;
@@ -64,8 +77,8 @@
 }
 
 /* Focus Effects */
-.form-group input:focus,
-.form-group textarea:focus {
+.contact-form .form-group input:focus,
+.contact-form .form-group textarea:focus {
     outline: none;
     border-color: #0033a0;
     background-color: #fff;
@@ -73,7 +86,9 @@
 
 /* Submit Button */
 .contact-form button {
+    display: block;
     width: 100%;
+    box-sizing: border-box;
     padding: 13px;
     background-color: #0033a0;
     color: #fff;
