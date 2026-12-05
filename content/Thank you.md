@@ -1,4 +1,5 @@
 +++
 title = "Thank You"
-description = "Your message has been received."
+description = "Thank you for contacting us."
+layout = "thank-you"
 +++
