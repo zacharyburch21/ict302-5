@@ -108,4 +108,76 @@
     .contact-form {
         padding: 20px;
     }
+
+/* Thank You Page */
+.thank-you-page {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 45px 30px;
+    text-align: center;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.thank-you-page h1 {
+    color: #0033a0;
+    margin-bottom: 20px;
+}
+
+.thank-you-page p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Thank You Buttons */
+.thank-you-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.thank-you-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    background-color: #0033a0;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.thank-you-btn:hover {
+    background-color: #002477;
+    color: #ffffff;
+}
+
+.thank-you-btn.home-btn {
+    background-color: #555;
+}
+
+.thank-you-btn.home-btn:hover {
+    background-color: #333;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .thank-you-page {
+        margin: 30px 15px;
+        padding: 30px 20px;
+    }
+
+    .thank-you-buttons {
+        flex-direction: column;
+    }
+
+    .thank-you-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
 }
