@@ -22,7 +22,7 @@ The proposed system would use cameras, sensors, software, and a central database
 
 An Automated License Plate Recognition (ALPR) uses camera and software to capture images of vehicle license plates and convert the characters into readable information.
 
-Within the proposed parking system, ALPR could be used to:
+The ALPR could be used to:
 
 - Identify vehicles entering or using designated parking lots.
 - Verify whether a vehicle is registered with a valid permit.
@@ -52,7 +52,7 @@ It could maintain information such as:
 - Parking permit information.
 - Parking lot and garage availability.
 - Visitor parking payments.
-- Parking usage statistics.
+- Parking statistics.
 
 Access to this information would need to be restricted to authorized university personnel.
 
