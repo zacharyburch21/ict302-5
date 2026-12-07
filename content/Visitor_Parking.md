@@ -4,4 +4,4 @@ draft = true
 title = 'Visitor Parking'
 tags = []
 +++
-[Home]({{< ref "/" >}}) | [Student](/student_parking/) | [Employee](/employee_parking/)
+[Student](/student_parking/) | [Employee](/employee_parking/)
