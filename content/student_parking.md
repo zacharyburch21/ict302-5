@@ -4,9 +4,8 @@ draft = true
 title = 'Student Parking'
 tags = []
 +++
-[Visitor](/visitor_parking/) | [Employee](/employee_parking/)
 
-<br>
+[Parking Citations](/students/parking-citations/)
 
 {{< studentparkingmap >}}
 
@@ -83,3 +82,6 @@ Email: transportation@uky.edu
 Office Hours: Monday-Friday, 7:30 AM - 5:00 PMs 
 
 Or get in touch [here](/contact/)
+
+
+[Visitor](/visitor_parking/) | [Employee](/employee_parking/)
