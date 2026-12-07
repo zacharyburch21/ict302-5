@@ -4,4 +4,4 @@ draft = true
 title = 'Visitor Parking'
 tags = []
 +++
-[Home](/home/) | [Student](/student_parking/) | [Employee](/employee_parking/)
+[Home](/http://localhost:1313//) | [Student](/student_parking/) | [Employee](/employee_parking/)
