@@ -4,6 +4,10 @@ title = 'UK Parking'
 theme = 'beautifulhugo'
 
 [[menus.main]]
+  name ='Parking Proposal'
+  url ='/ICT_solution'
+  weight = 1
+[[menus.main]]
   name ='Home'
   url = '/'
   weight = 10
