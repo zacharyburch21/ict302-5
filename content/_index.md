@@ -21,6 +21,8 @@ Use the daytime campus parking map below to locate parking areas. Check the lege
 
 **Before you park:** Check posted signs and curb markings when you arrive. They take precedence over map information. The map does not show temporary closures or special-event impacts.
 
+[Bus Routs](/bus-routs)
+
 
 ---
 
