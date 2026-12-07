@@ -6,6 +6,6 @@ title = 'Proposed ICT Parking Solution'
 
 {{< ict_solution_logo >}}
 
-# Proposed ICT Solution: Smart Campus Parking System
+# Smart Campus Parking System
 
 ## What is the proposed solution?
