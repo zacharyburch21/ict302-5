@@ -4,11 +4,7 @@ draft = false
 title = 'Proposed ICT Parking Solution'
 +++
 
-<div style="text-align: center;">
-    <img src="/images/Campus%20Smart%20Parking%20System.png"
-         alt="Campus Smart Parking System Logo"
-         width="200">
-</div>
+{{< ict_solution_logo >}}
 
 # Proposed ICT Solution: Smart Campus Parking System
 
