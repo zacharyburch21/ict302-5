@@ -4,6 +4,8 @@ draft = false
 +++
 
 [Proposed ICT Parking Solution](/ict_solution/)
+
+[Bus Routes](/bus-routes) 
  
  Find Your Parking at UK
 =======
@@ -23,7 +25,6 @@ Use the daytime campus parking map below to locate parking areas. Check the lege
 
 **Before you park:** Check posted signs and curb markings when you arrive. They take precedence over map information. The map does not show temporary closures or special-event impacts.
 
-[Bus Routes](/bus-routes)
 
 
 ---
