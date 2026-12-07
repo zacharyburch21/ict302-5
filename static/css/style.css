@@ -1,0 +1,183 @@
+/* Contact Form Container */
+.contact-form {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.contact-form h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.form-description {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Force Form Fields Into Vertical Layout */
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.contact-form .form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Labels Above Input Boxes */
+.contact-form .form-group label {
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Name, Email, Subject Inputs */
+.contact-form .form-group input {
+    display: block;
+    width: 100%;
+    height: 45px;
+    min-height: 45px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    background-color: #fafafa;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+/* Message Textarea - 3 Rows */
+.contact-form .form-group textarea {
+    display: block;
+    width: 100%;
+    height: 75px;
+    min-height: 75px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    background-color: #fafafa;
+    font-size: 15px;
+    font-family: inherit;
+    resize: vertical;
+}
+
+/* Focus Effects */
+.contact-form .form-group input:focus,
+.contact-form .form-group textarea:focus {
+    outline: none;
+    border-color: #0033a0;
+    background-color: #fff;
+}
+
+/* Submit Button */
+.contact-form button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    background-color: #0033a0;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #002477;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    .contact-form {
+        padding: 20px;
+    }
+
+/* Thank You Page */
+.thank-you-page {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 45px 30px;
+    text-align: center;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.thank-you-page h1 {
+    color: #0033a0;
+    margin-bottom: 20px;
+}
+
+.thank-you-page p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Thank You Buttons */
+.thank-you-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.thank-you-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    background-color: #0033a0;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.thank-you-btn:hover {
+    background-color: #002477;
+    color: #ffffff;
+}
+
+.thank-you-btn.home-btn {
+    background-color: #555;
+}
+
+.thank-you-btn.home-btn:hover {
+    background-color: #333;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .thank-you-page {
+        margin: 30px 15px;
+        padding: 30px 20px;
+    }
+
+    .thank-you-buttons {
+        flex-direction: column;
+    }
+
+    .thank-you-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

@@ -3,6 +3,10 @@ date = '2026-10-01T11:44:45-04:00'
 draft = true
 title = 'Employee Parking'
 +++
+[Student](/student_parking/) | [Visitor](/visitor_parking/)
+
+<br>
+
 The University of Kentucky offers several parking options for faculty and staff. Employees can choose a parking permit based on their work location, schedule, and budget.
 
 ## Employee Parking Permits
@@ -48,3 +52,5 @@ Phone: 859-257-5757
 Email: transportation@uky.edu
 
 Office Hours: Monday-Friday, 7:30 AM - 5:00 PMs 
+
+Or get in touch [here](/contact/)

@@ -1,0 +1,122 @@
+{{ define "main" }}
+
+<link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+
+<div class="container contact-page">
+
+    <h1>Contact Us</h1>
+
+    <p class="contact-intro">
+        Have a question or need assistance?
+        We'd love to hear from you! <br>
+        Get in touch using the information below.
+    </p>
+
+    <div class="contact-container">
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+            <h2>Send Us a Message!</h2>
+            <p class="form-description">
+                Fill out the form below and we'll get back to you.
+            </p>
+
+        <form action="/thank-you/" method="GET">
+            
+                <div class="form-group">
+                    <label for="name">Your Name:</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject:</label>
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter the subject">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="3"
+                        placeholder="How can we help you?"
+                        required></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </div>
+
+        <!-- Contact Information -->
+        <aside class="contact-info">
+            <h2>Contact Information</h2>
+
+            <div class="info-group">
+                <h3>Email</h3>
+                <p>
+                    <a href="mailto:transportation@uky.edu">
+                        transportation@uky.edu
+                    </a>
+                </p>
+            </div>
+
+            <div class="info-group">
+                <h3>Phone</h3>
+                <p>
+                    <a href="tel:8592575757">859-257-5757</a>
+                </p>
+            </div>
+
+            <div class="info-group">
+                <h3>Location</h3>
+                <p>721 Elizabeth St. Lexington, KY 40506</p>
+            </div>
+
+            <div class="info-group">
+                <h3>Business Hours</h3>
+                <p>M - F - 7:30 am - 5 pm</p>
+            </div>
+
+            <div class="info-group">
+                <h3>Social Media</h3>
+                <p>
+                    <a href="https://www.instagram.com/ukytransportation/"
+                       target="_blank" rel="noopener noreferrer">Instagram</a> |
+
+                    <a href="https://x.com/UKParking"
+                       target="_blank" rel="noopener noreferrer">X</a> |
+
+                    <a href="https://www.facebook.com/UKWildcatWheels"
+                       target="_blank" rel="noopener noreferrer">Facebook</a> |
+
+                    <a href="https://www.youtube.com/@ukytransportation"
+                       target="_blank" rel="noopener noreferrer">YouTube</a>
+                </p>
+            </div>
+
+        </aside>
+
+    </div>
+</div>
+
+{{ end }}
