@@ -2,6 +2,9 @@
 date = '2026-12-07T16:31:43-05:00'
 draft = true
 title = 'Parking Citations'
+[build]
+list = 'never'
+render = 'always'
 +++
 Students who violate parking regulations at the University of Kentucky may receive a parking citation. Students are responsible for following campus parking rules and parking in their designated areas.
 
