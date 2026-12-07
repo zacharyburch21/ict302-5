@@ -7,6 +7,8 @@ tags = []
 
 [Parking Citations](/students/parking-citations/)
 
+[Overnight Parking](/overnight_parking/)
+
 {{< studentparkingmap >}}
 
 The University of Kentucky offers several parking options on campus for both full-time and part-time students. Students can choose a parking permit based on whether or not they live on campus, as well as budget and schedule.
