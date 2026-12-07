@@ -61,7 +61,8 @@ The University of Kentucky offers several parking options on campus for both ful
 - **College Way East and West Lots**
 - **Wildcat Court Lot**
 
-
+#### Remote
+- **Shawneetown/Greg Page**
 
 ## How to Purchase a Permit
 
