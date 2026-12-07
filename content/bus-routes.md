@@ -6,6 +6,10 @@ title = 'Bus Routes'
 
 **Blue Route**
 
+Operation- Monday- Friday 6:45 a.m. to 12:00 a.m.
+
+
+
 **White Route**
 
 **Green Route**
