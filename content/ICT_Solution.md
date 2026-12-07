@@ -4,52 +4,100 @@ draft = false
 title = 'Proposed ICT Parking Solution'
 +++
 
+{{< ict_solution_logo >}}
 
 # Smart Campus Parking System
 
-## What is the proposed solution?
-The proposed ICT solution is a Smart Campus Parking System that uses technology to improve parking at the University of Kentucky. The system would use automated license plate recognition cameras and parking data to help monitor parking availability and permit usage across campus.
+## What is a Smart Campus Parking System?
 
-## Why Is This Solution Needed?
+A Smart Campus Parking System is a proposed technology-based solution designed to improve how parking is managed across the University of Kentucky campus parking lots. It would implement a mix of technology to make it easier for students, employees, faculty, staff, and visitors to locate parking faster.
 
-Finding an available parking space can be frustrating for students, employees, and visitors. During busy hours, drivers may spend unnecessary time driving through parking lots looking for an open space.
+The goal is to reduce the time spent searching for parking, improve the existing parking spaces, and provide a more organized and expedited parking experience for the university communities.
 
-This solution would help address these problems by providing more accurate and updated parking information.
+## What technology would the system use?
 
-## How Would the System Work?
+The proposed system would use cameras, sensors, software, and a central database to provide accurate parking info that work together to monitor availability, manage permitted vehicles, and provide information on available spots to users.
 
-- Cameras would be installed at parking lot entrances and exits.
-- License plate recognition technology would help verify parking permits.
-- Parking data would be collected to monitor lot availability.
-- Students and employees could check parking availability online.
-- Solar-powered equipment could reduce energy usage.
+### 1. Automated License Plate Recognition (ALPR)
 
-## Benefits of the Proposed Solution
+An Automated License Plate Recognition (ALPR) uses camera and software to capture images of vehicle license plates and convert the characters into readable information.
 
-### Students
+Within the proposed parking system, ALPR could be used to:
 
-Students could spend less time searching for parking and better plan their commute to campus.
+- Identify vehicles entering or using designated parking lots.
+- Verify whether a vehicle is registered with a valid permit.
+- Assist with identifying available or unauthorized parking.
+- Connect registered license plates with existing parking accounts
 
-### Employees
+This can help reduce the need for creating parking permits, and assist in verification of its users and vehicles parking on campus. 
 
-Employees could check parking availability before arriving at work.
+### 2. Parking Occupancy Sensors and Cameras
 
-### Visitors
+Sensors and monitoring cameras could be installed throughout selected parking lots and garages to determine whether spaces are occupied.
 
-Visitors could find available parking areas without being familiar with campus.
+These technologies could:
 
-### UK Transportation Services
+- Monitor the availability of individual spaces or parking areas.
+- Update parking availability information in real time.
+- Help identify parking facilities that are frequently full or underused.
+- Provide information that helps students choose where to park.
 
-Transportation Services could use collected parking data to better understand parking demand and improve future parking decisions.
+### 3. Centralized Database
 
-## Privacy and Security
+A centralized database would connect information collected by the cameras, sensors, parking permits, and payment systems.
 
-Because the system would collect vehicle information, it would be important to protect that information. Access to collected data should be limited to authorized personnel, and the university should establish clear policies regarding how long information is stored.
+It could maintain information such as:
 
-## Future Implementation
+- Registered vehicle license plates.
+- Parking permit information.
+- Parking lot and garage availability.
+- Visitor parking payments.
+- Parking usage statistics.
 
-The university could begin by testing the system in a few high-traffic parking lots. Feedback from students, employees, and Transportation Services could help determine whether the system should be expanded to other areas of campus.
+Access to this information would need to be restricted to authorized university personnel.
 
-## Expected Outcome
+### 4. Website and Mobile Access
 
-The overall goal of this proposed solution is to make campus parking more efficient, reduce traffic congestion, and improve the parking experience for everyone at the University of Kentucky.
+A website or mobile application would allow students and visitors to access parking information without having to physically visit each parking facility.
+
+Users could potentially:
+
+- View available parking locations.
+- Check parking availability before travel.
+- View parking rules and permit information.
+- Locate visitor parking and payment information.
+- Receive notifications about parking availability or changes.
+
+## Why is this solution being proposed?
+
+Parking availability and accessibility have become a challenge for Universities and its community, particularly during busy class periods and major campus events.
+
+Spending additional time searching for parking and walking to campus impacts many peoples schedules. This can create unnecessary traffic, frustration, and delays when trying to get to class.
+
+This solution is being proposed to address these challenges by using ICT to make parking availability more informing and management more efficient.
+
+Rather than relying entirely on students to locate available spaces themselves, the university could provide updated information that helps them make better parking decisions before arriving on campus.
+
+## When would the system be implemented?
+
+The system would require planning, testing, and gradual implementation rather than being introduced across the entire campus immediately. It would be rolled out in phases to test the planning, evaluating, gradual implementation, testing, and expanding to more lots.
+
+The actual integration of this system would require university approval, funding, infrastructure integration, test results.
+
+## Privacy and Security Concerns
+
+Due to the nature of this design, recognizing vehicle plates, storing for database information, privacy and security is warranted and needs to be taken into consideration through its development
+
+Important precautions include:
+
+- Limited access to parking information to authorized users.
+- clear policy guidelines and how long information is retained.
+- Using collected data for authorized parking purposes.
+- Protecting information with necessary security measures.
+- Review records before establishing or enforcing actions.
+
+## Overall Goal
+
+The overall goal of the proposed system is to use information and communication technology to improve campus parking accessibility, organization, and management.
+
+By combining ALPR, occupancy monitoring, centralized data management, and digital access to parking information, the university could create a more efficient parking experience for the campus community.
