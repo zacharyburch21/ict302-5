@@ -4,6 +4,9 @@ draft = true
 title = 'Employee Parking'
 +++
 [Student](/student_parking/) | [Visitor](/visitor_parking/)
+
+<br>
+
 The University of Kentucky offers several parking options for faculty and staff. Employees can choose a parking permit based on their work location, schedule, and budget.
 
 ## Employee Parking Permits
