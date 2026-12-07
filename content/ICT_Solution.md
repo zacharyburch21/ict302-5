@@ -29,7 +29,7 @@ The ALPR could be used to:
 - Assist with identifying available or unauthorized parking.
 - Connect registered license plates with existing parking accounts
 
-This can help reduce the need for creating parking permits, and assist in verification of its users and vehicles parking on campus. 
+This can help reduce the need for creating parking permits and assist in verification of its users and vehicles parking on campus. 
 
 ### 2. Parking Occupancy Sensors and Cameras
 
