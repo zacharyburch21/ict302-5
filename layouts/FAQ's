@@ -1,18 +1,19 @@
+
 <style>
-  .faq-section {
-    max-width: 850px;
-    margin: 20px auto;
-    padding: 15px; 
-}
+    .faq-section {
+        max-width: 850px;
+        margin: 20px auto;
+        padding: 15px;
+    }
 
-.faq-item {
-  border: 1px solid #CCC;
-  padding: 15px;
-  margin-bottom: 12px;
-  border-radius: 5px;
-}
+    .faq-item {
+        border: 1px solid #CCC;
+        padding: 15px;
+        margin-bottom: 12px;
+        border-radius: 5px;
+    }
 
-   .faq-item h3 {
+    .faq-item h3 {
         margin-top: 0;
         margin-bottom: 15px;
     }
@@ -21,48 +22,64 @@
         margin-bottom: 10px;
         line-height: 1.5;
     }
+
+    .faq-divider {
+        border: 0;
+        border-top: 2px solid #999;
+        margin: 40px 0;
+    }
+
+    .faq-heading {
+        margin-bottom: 20px;
+    }
 </style>
 
 <section class="faq-section">
 
-  <h2>Campus Parking - Frequently Asked Questions</h2>
+    <h2>Campus Parking - Frequently Asked Questions</h2>
 
-  <div class="faq=item">
-    <h3>1. Do I need a parking permit to park on campus?</h3>
-    <p>The University requires all students, faculty, and staff to obtain valid parking permits to park in campus provided parking areas.</p>
-</div>
+    <div class="faq-item">
+        <h3>1. Do I need a parking permit to park on campus?</h3>
+        <p>The University requires all students, faculty, and staff to obtain valid parking permits to park in campus-provided parking areas.</p>
+    </div>
 
-<div class=faq-item">
-  <h3>2. How much does campus parking permits cost?</h3>
-  <p>The cost of a parking permit varies on the type of permit and its duration. Usually ranging from $500 per academic year for students, and employees usually being payed through pre-tax payroll deduction.</p>
-</div>
+    <div class="faq-item">
+        <h3>2. How much do campus parking permits cost?</h3>
+        <p>The cost of a parking permit varies depending on the type of permit and its duration. Student permits usually range from $500 per academic year, while employee permits are generally paid through pre-tax payroll deductions.</p>
+    </div>
 
- <div class="faq-item">
+    <div class="faq-item">
         <h3>3. Where can I purchase or register for a parking permit?</h3>
         <p>Parking permits are typically available through the university's parking services website or transportation office.</p>
     </div>
 
     <div class="faq-item">
         <h3>4. Can I park anywhere on campus with my permit?</h3>
-        <p>No. The arking permit you purchase will generally correspond to a designated parking zone, lot, or garage. Prior to the start of the year it is important you are knowledgeable in where you maay park</p>
+        <p>No. The parking permit you purchase will generally correspond to a designated parking zone, lot, or garage. Before the start of the academic year, it is important to understand where you are permitted to park.</p>
     </div>
 
     <div class="faq-item">
         <h3>5. What happens if I park on campus without a valid permit?</h3>
-        <p>Vehicles parked in permit-required areas without authorization will target to parking citations. Fines may range from $30 - $100 depending on the violation that was done.</p>
+        <p>Vehicles parked in permit-required areas without authorization may receive parking citations. Fines may range from $30 to $100 depending on the violation.</p>
     </div>
 
     <div class="faq-item">
         <h3>6. Is visitor parking available on campus?</h3>
-        <p>There are provided designated visitor parking areas that will charge hourly rates at $3 per hour with a $30 maximum per exist in garages.</p>
+        <p>Designated visitor parking areas are available. Garage parking costs $3 per hour, with a $30 maximum per visit.</p>
     </div>
 
-<------DIVIDER BETWEEN TOPICS------->
+    <!-- DIVIDER BETWEEN TOPICS -->
 
-<hr class="faq-heading">
+    <hr class="faq-divider">
 
-<H2> UKY 
+    <!-- SECOND Q&A SECTION -->
+
     <div class="faq-heading">
+        <h2>UKY Technology-Based Parking Solutions</h2>
+        <p>Questions regarding technology and potential improvements to campus parking.</p>
+    </div>
+
+    <div class="faq-item">
         <h3>1. Testing so far</h3>
         <p>Test</p>
     </div>
