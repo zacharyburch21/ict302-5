@@ -1,5 +1,5 @@
 +++
-date = '2026-10-08T11:47:53-04:00'
+date = '2026-10-01T11:47:53-04:00'
 draft = false
 title = 'Student Parking'
 tags = ['Student Information', 'Parking', 'Campus Parking']
