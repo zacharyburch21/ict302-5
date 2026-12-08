@@ -1,6 +1,6 @@
 +++
 date = '2026-10-01T12:09:57-04:00'
-draft = false
+draft = true
 title = 'Proposed ICT Parking Solution'
 +++
 
