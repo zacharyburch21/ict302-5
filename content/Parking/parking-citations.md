@@ -1,6 +1,6 @@
 +++
 date = '2026-12-07T16:31:43-05:00'
-draft = true
+draft = false
 title = 'Parking Citations'
 [build]
 list = 'never'
@@ -41,4 +41,4 @@ Email: transportation@uky.edu
 
 [UK Transportation Services](https://transportation.uky.edu/)
 
-[Return to Student Parking](/students/)
+[Return to Student Parking]({{< ref "parking/student_parking.md" >}}) 
