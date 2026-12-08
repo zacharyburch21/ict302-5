@@ -1,3 +1,4 @@
+
 /* Contact Form Container */
 .contact-form {
     width: 100%;
@@ -26,13 +27,6 @@
     width: 100%;
     display: block;
     margin: 0 auto 25px auto;
-}
-
-/* Force Form Fields Into Vertical Layout */
-.contact-form form {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
 }
 
 /* Force Form Fields Into Vertical Layout */
@@ -123,6 +117,7 @@
     .contact-form {
         padding: 20px;
     }
+}
 
 /* Thank You Page */
 .thank-you-page {
@@ -195,4 +190,14 @@
         width: 100%;
         box-sizing: border-box;
     }
+}
+
+/* Globally Center Hugo Page Titles */
+.page-heading,
+.post-heading,
+.page-heading h1,
+.post-heading h1,
+h1.article-title,
+h1.post-title {
+    text-align: center !important;
 }
