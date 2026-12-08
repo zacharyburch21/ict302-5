@@ -115,4 +115,4 @@ Bus routes and operating hours may change during holidays, academic breaks, and 
 
 [UK Transportation Services](https://transportation.uky.edu/transit)
 
-[Return to Student Parking](/student_parking/)
+[Return to Student Parking]({{< ref "parking/student_parking.md" >}})
