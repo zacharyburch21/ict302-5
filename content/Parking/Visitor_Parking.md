@@ -1,10 +1,10 @@
 +++
 date = '2026-10-01T11:47:12-04:00'
-draft = true
+draft = false
 title = 'Visitor Parking'
 tags = []
 +++
-[Student](/student_parking/) | [Employee](/employee_parking/)
+[Student]({{< ref "parking/Student_parking.md" >}}) | [Employee]({{< ref "parking/Employee_parking.md" >}})
 
 The University of Kentucky provides several parking options for people visiting campus. Whether you are visiting a student, attending a campus event, or touring the university, there are both short-term and daily parking options available.
 
