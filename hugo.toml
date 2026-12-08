@@ -39,7 +39,3 @@ theme = 'beautifulhugo'
   name ='Contact'
   url = '/Contact'
   weight = 60
-  [[menus.main]]
-  name ='Thank You'
-  url = '/Thank You'
-  weight = 60
