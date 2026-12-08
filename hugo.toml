@@ -2,7 +2,7 @@ baseURL = 'https://example.org/'
 locale = 'en-us'
 title = 'UK Parking'
 theme = 'beautifulhugo'
-
+[params]
 [[menus.main]]
   name ='Parking Proposal'
   url ='/information/ICT_solution'

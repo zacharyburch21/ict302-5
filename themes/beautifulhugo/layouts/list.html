@@ -7,13 +7,15 @@
             {{.}}
           </div>
         {{ end }}
+        {{ if not .IsHome }}        
         <div class="posts-list">
           {{ $pag := partial "func/paginate.html" . }}
           {{ range $pag.Pages }}
             {{ partial "post_preview.html" .}}
           {{ end }}
         </div>
-        {{ partial "paginator.html" . }}
+        {{ end }}      
+      {{ partial "paginator.html" . }}
       </div>
     </div>
   </div>
