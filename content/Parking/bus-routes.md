@@ -2,6 +2,7 @@
 date = '2026-12-07T16:43:54-05:00'
 draft = false
 title = 'Bus Routes'
+showMeta = false
 +++
 
 The University of Kentucky offers free campus bus transportation for students, employees, and visitors. Campus buses are a convenient option for students who park farther away from their classes or need to travel across campus.
