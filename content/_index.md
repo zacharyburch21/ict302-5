@@ -3,9 +3,9 @@ title = ''
 draft = false
 +++
 
-[Proposed ICT Parking Solution](/ict_solution/)
+[Proposed ICT Parking Solution](/information/ICT_Solution/)
 
-[Bus Routes](/bus-routes) 
+[Bus Routes](/parking/bus-routes/)
  
  Find Your Parking at UK
 =======
