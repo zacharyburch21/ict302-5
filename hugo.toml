@@ -11,26 +11,18 @@ theme = 'beautifulhugo'
   name ='Home'
   url = '/'
   weight = 10
-[[menus.main]]
-  name ='Employee Parking'
-  url = '/Employee_Parking'
-  weight = 30
  [[menus.main]]
   name ='Student Parking'
   url = '/Student_Parking'
   weight = 20
+  [[menus.main]]
+  name ='Employee Parking'
+  url = '/Employee_Parking'
+  weight = 30
  [[menus.main]]
   name ='Visitor Parking'
   url = '/Visitor_Parking'
   weight = 40
- [[menus.footer]]
-  name ='Privacy'
-  url = '/Visitor_Parking'
-  weight = 20
-[[menus.footer]]
-  name ='Terms'
-  url = ''
-  weight = 20
 [[menus.main]]
   name ='Q&A'
   url = '/Q&A'
@@ -39,3 +31,19 @@ theme = 'beautifulhugo'
   name ='Contact'
   url = '/Contact'
   weight = 60
+ [[menus.footer]]
+  name ='Privacy'
+  url = '/Visitor_Parking'
+  weight = 20
+[[menus.footer]]
+  name ='Terms'
+  url = ''
+  weight = 20
+[[menus.footer]]
+  name = 'Parking Citations'
+  url = '/students/parking-citations'
+  weight = 30
+[[menus.footer]]
+  name = 'Overnight Parking'
+  url = '/overnight_parking'
+  weight = 30
