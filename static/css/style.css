@@ -20,6 +20,21 @@
     margin-bottom: 25px;
 }
 
+/* Center Main Contact Us Heading */
+.contact-page h1 {
+    text-align: center;
+    width: 100%;
+    display: block;
+    margin: 0 auto 25px auto;
+}
+
+/* Force Form Fields Into Vertical Layout */
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
 /* Force Form Fields Into Vertical Layout */
 .contact-form form {
     display: flex;
