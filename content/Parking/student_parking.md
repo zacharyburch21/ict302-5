@@ -1,13 +1,13 @@
 +++
 date = '2026-10-08T11:47:53-04:00'
-draft = true
+draft = false
 title = 'Student Parking'
-tags = []
+tags = ['Student Information', 'Parking', 'Campus Parking']
 +++
 
-[Parking Citations](/students/parking-citations/)
+[Parking Citations]({{< ref "parking/parking-citations.md" >}})
 
-[Overnight Parking](/overnight_parking/)
+[Overnight Parking]({{< ref "parking/overnight_parking.md" >}})
 
 {{< studentparkingmap >}}
 
@@ -83,7 +83,7 @@ Email: transportation@uky.edu
 
 Office Hours: Monday-Friday, 7:30 AM - 5:00 PMs 
 
-Or get in touch [here](/contact/)
+Or get in touch [here]({{< ref "information/Contact.md" >}})
 
 
-[Visitor](/visitor_parking/) | [Employee](/employee_parking/)
+[Visitor]({{< ref "parking/Visitor_Parking.md" >}}) | [Employee]({{< ref "parking/Employee_parking.md" >}})
