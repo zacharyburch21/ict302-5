@@ -192,12 +192,19 @@
     }
 }
 
-/* Globally Center Hugo Page Titles */
-.page-heading,
-.post-heading,
-.page-heading h1,
-.post-heading h1,
-h1.article-title,
-h1.post-title {
+/* Center Beautiful Hugo page and post headings */
+header.header-section .intro-header .page-heading,
+header.header-section .intro-header .post-heading {
+    text-align: center !important;
+}
+
+header.header-section .intro-header .page-heading h1,
+header.header-section .intro-header .post-heading h1 {
+    text-align: center !important;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header.header-section .intro-header .post-heading .post-meta {
     text-align: center !important;
 }
